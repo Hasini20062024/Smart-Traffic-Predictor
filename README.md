@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+# Smart-Traffic-Predictor
+ML-based traffic prediction using XGBoost, FastAPI and Docker.
+>>>>>>> 5fd60a6e651d963574dc005e684079711c837384
 # 🚦 Smart Traffic & Congestion Predictor
 
 An end-to-end Machine Learning project that predicts next-hour traffic volume using **XGBoost**, deployed as a REST API using **FastAPI** and containerized with **Docker**.
@@ -189,4 +194,8 @@ GitHub:https://github.com/Hasini20062024
 
 ---
 
+<<<<<<< HEAD
 ⭐ If you find this project interesting, consider giving this repository a star!
+=======
+⭐ If you find this project interesting, consider giving this repository a star!
+>>>>>>> 5fd60a6e651d963574dc005e684079711c837384
